@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MNL Tour - Maps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="bluebg.mp4" type="video/mp4">
+    </video>
+    <div class="bg-overlay"></div>
+
+    <div class="navbar">
+        <a href="index.html">HOME</a>
+        <a href="stops.html">STOPS</a>
+        <a href="itinerary.html">ITINERARY</a>
+        <a href="maps.html">MAPS</a>
+        <a href="tips.html">TIPS</a>
+    </div>
+
+    <div class="section">
+        <h2>Interactive Tour Maps</h2>
+        <p>Click the buttons below to switch the map between each Manila tour stop.</p>
+
+        <div class="card">
+            <div class="pill-row">
+                <button onclick="showMap('https://maps.google.com/maps?q=Fort+Santiago,+Intramuros,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'Fort Santiago')">Fort Santiago</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=Manila+Cathedral,+Intramuros,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'Manila Cathedral')">Manila Cathedral</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=Rizal+Park,+Ermita,+Manila&t=&z=15&ie=UTF8&iwloc=&output=embed', 'Rizal Park')">Rizal Park</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=Manila+Baywalk,+Roxas+Blvd,+Manila&t=&z=15&ie=UTF8&iwloc=&output=embed', 'Baywalk')">Baywalk</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=Binondo,+Manila&t=&z=15&ie=UTF8&iwloc=&output=embed', 'Binondo')">Binondo</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=National+Museum+of+Fine+Arts,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'National Museum of Fine Arts')">Fine Arts Museum</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=National+Museum+of+Anthropology,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'National Museum of Anthropology')">Anthropology Museum</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=National+Museum+of+Natural+History,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'National Museum of Natural History')">Natural History Museum</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=San+Agustin+Church,+Intramuros,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'San Agustin Church')">San Agustin Church</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=Jones+Bridge,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'Jones Bridge')">Jones Bridge</button>
+                <button onclick="showMap('https://maps.google.com/maps?q=Quiapo+Church,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed', 'Quiapo Church')">Quiapo Church</button>
+            </div>
+
+            <h3 id="map-label" style="margin-top: 16px;">Showing: Fort Santiago</h3>
+
+            <iframe
+                id="tour-map"
+                class="map-frame"
+                src="https://maps.google.com/maps?q=Fort+Santiago,+Intramuros,+Manila&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <footer>
+        <p>MNL Tour</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

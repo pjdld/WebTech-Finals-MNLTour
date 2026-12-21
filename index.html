@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MNL Tour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="bluebg.mp4" type="video/mp4">
+    </video>
+    <div class="bg-overlay"></div>
+
+    <div class="navbar">
+        <a href="index.html">HOME</a>
+        <a href="stops.html">STOPS</a>
+        <a href="itinerary.html">ITINERARY</a>
+        <a href="maps.html">MAPS</a>
+        <a href="tips.html">TIPS</a>
+    </div>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h1 id="tour-title">MNL Tour</h1>
+            <p>Walled forts, heritage churches, sunset baywalks, and Chinatown eats in one easy day.</p>
+            <div class="pill-row">
+                <span class="pill">10 Stops</span>
+                <span class="pill">1-Day Route</span>
+                <span class="pill">Walk & Jeepney</span>
+            </div>
+            <button onclick="highlightTour()">Highlight Tour</button>
+            <button onclick="greetTraveler()">Plan Your Visit</button>
+            <p id="traveler-msg"></p>
+        </div>
+        <img src="bwalk.jpg" alt="Manila Baywalk sunset" class="hero-photo">
+    </div>
+
+    <div class="section">
+        <h2>Featured Snapshot</h2>
+        <div class="grid-2">
+            <div class="card">
+                <img src="fsantiago.jpg" alt="Fort Santiago" class="mini-img">
+                <h3>Old Manila Heritage</h3>
+                <p>Start in Intramuros for stone gates, plazas, and centuries-old landmarks.</p>
+            </div>
+            <div class="card">
+                <img src="chnatown.jpg" alt="Binondo Chinatown" class="mini-img">
+                <h3>Evening Food Crawl</h3>
+                <p>Wrap up in Binondo with hopia, dumplings, and warm noodle bowls.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>MNL Tour</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
